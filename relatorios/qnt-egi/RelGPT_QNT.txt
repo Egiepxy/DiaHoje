@@ -1,5 +1,5 @@
 RELGPT — QNT EGI — TESTES AUTOMÁTICOS — 100% FICTÍCIO — NÃO ORDEM
-Gerado: 2026-12-06T01:47:46.352Z | Último candle 4h: 2026-12-05T23:59:59.999Z
+Gerado: 2026-12-06T13:45:03.351Z | Último candle 4h: 2026-12-06T11:59:59.999Z
 Ativo QNTUSDT | Binance Spot pública | candles fechados 4h e 1h
 Configuração CONGELADA: 3 confirmações + 2 candles 4h de descanso
 Corte prospectivo FIXO: 2026-10-28T19:59:59.999Z | 1793217599999
@@ -7,9 +7,9 @@ Execução automática: DIÁRIA
 Dados: 4h 1000 | 1h 2000
 Sem chave, sem ordens, sem futuros, sem alavancagem.
 
-PÓS-CORTE 28/10/2026 (PROSPECTIVA) | 2026-10-28T19:59:59.999Z a 2026-12-05T23:59:59.999Z
-  Candles novos 229 | Mínimo prospectivo 180: ATINGIDO (não implica aprovação)
-  NORMAL (taxa 10bps/slip 5bps) | 3+2: 66.84 USDT | V1.1: 63.06 USDT | HOLD: 55.67 USDT | vs HOLD: 11.17 USDT | drawdown 3+2: 35.70% | drawdown HOLD: 47.38% | taxas: 0.22 USDT | operações (inclui compra inicial): 4 | pendente: NÃO
+PÓS-CORTE 28/10/2026 (PROSPECTIVA) | 2026-10-28T19:59:59.999Z a 2026-12-06T11:59:59.999Z
+  Candles novos 232 | Mínimo prospectivo 180: ATINGIDO (não implica aprovação)
+  NORMAL (taxa 10bps/slip 5bps) | 3+2: 67.69 USDT | V1.1: 63.84 USDT | HOLD: 57.36 USDT | vs HOLD: 10.32 USDT | drawdown 3+2: 35.70% | drawdown HOLD: 47.38% | taxas: 0.22 USDT | operações (inclui compra inicial): 4 | pendente: NÃO
     2026-10-28T20:00:00.000Z | COMPRA INICIAL | QNT 0.496792 @ 201.09 | taxa 0.0999
     2026-11-10T16:00:00.000Z | VENDA PARCIAL | QNT 0.248396 @ 180.66 | taxa 0.0449
     2026-11-23T20:00:00.000Z | RECOMPRA | QNT 0.248396 @ 159.76 | taxa 0.0397
